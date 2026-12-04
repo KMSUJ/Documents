@@ -6,7 +6,7 @@
 
 2. Aktualizuj daty.
 
-3. Nie usuwaj paragrafów, ustępów ani punktów, stosuj notację:
+3. Nie usuwaj paragrafów, ustępów ani punktów; stosuj notację:
 
     a) (uchylony)
 
@@ -14,7 +14,7 @@
 
 4. Nie zmieniaj numeracji.
 
-5. Zachowuj kompatybilność pomiędzy Pandocem i GitHubem.
+5. Zachowuj kompatybilność pomiędzy Pandociem i GitHubem.
 
 ## Budowanie plików pdf
 
